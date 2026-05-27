@@ -1,0 +1,200 @@
+product_key,PCODE,TYPE,DESCRIP,PRICE,COST,supplier
+1,SW1005,Database,Track-It-All,560.0,425.0,"Software America, Inc."
+2,SW1207,Database,Omnibus,499.95,450.0,Software America
+3,SW3049,Database,Balboa,499.0,300.0,Software America
+4,SW2842,Financial,Stock Market Analyst,69.95,45.0,Software America
+5,SW4187,Financial,Tax Relief (Version 10.40),77.95,54.5,Software America
+6,SW5901,Financial,Family Budget Minder,39.99,29.0,Software America
+7,SW1991,Games,Quest for the King's Ear,29.5,22.75,Software America
+8,SW2123,Games,Dazed Knights Tournament,29.0,22.3,"Software America, Inc."
+9,SW3625,Games,Chessmate,35.5,29.0,Software America
+10,SW3802,Games,Beat the Casino,49.95,34.0,Software America
+11,SW3895,Games,F-123 Fright Stimulator,85.5,56.0,Software America
+12,SW4155,Games,War of the Words,25.0,22.0,Software America
+13,SW5338,Games,Zoot Suit Zeke,36.5,29.4,"Software America, Incorporated"
+14,SW6269,Games,Surgical Shortcuts,23.95,19.0,Software America
+15,SW6531,Games,Deviant Sumo Lizards,49.0,39.0,Software America
+16,SW7935,Games,Foxtrot and Tango II,49.95,34.0,Software America
+17,SW9521,Games,Vanna Visits Vancouver,115.0,84.0,Software America
+18,SW9604,Games,Battle for the Seas,189.99,142.5,Software America
+19,SW9782,Games,"Flys, Hooks, and Bobbers",19.95,9.0,Software America
+20,SW1526,Graphics,Easy Draw,120.5,98.0,Office Solutions
+21,SW3545,General,Pixel Perfect,329.95,244.5,Office Solutions
+22,SW3617,Graphics,Radcliffe Graphics,585.95,396.3,"Office Solutions, Inc."
+23,SW3909,Graphics,Topspot 4.0,99.95,89.95,Office Solutions Co.
+24,SW4550,Graphics,Paintit Deluxe,150.5,128.45,Office Solutions
+25,SW4773,Graphics,DaVinci Draws,299.95,250.0,"Software America Company, Inc."
+26,SW4792,Graphics,Painter's Choice,89.95,59.75,Software America
+27,SW7013,Graphics,Professional Draw,105.0,89.95,Software America
+28,SW7221,Graphics,Colorama,49.95,39.95,Software America
+29,SW4575,Language,PASCAL,199.95,169.0,Programmer's Choice
+30,SW5493,Language,COBOL,139.99,101.0,Programmer's Choice
+31,SW6132,Language,LISP,325.5,250.0,"Programmer's Coice, Inc."
+32,SW6352,Language,DOS 8.9,499.95,399.0,"Programmer's Choice, Inc."
+33,SW7383,Language,FORTRAN,155.95,129.0,"Programmer's Choice, Inc."
+34,SW7573,Language,BASIC,125.38,100.0,Programmer's Choice
+35,SW7823,Network,Connect-It Plus,325.87,229.99,"Software America, Inc."
+36,SW8241,Network,Tete-a-Tete,353.95,232.0,Software America
+37,SW9023,Network,Lantastic 5.5,135.5,125.0,Software America
+38,SW7384,Publishing,The Word's Out,150.5,125.0,"Software America Company, Inc."
+39,SW7585,Publishing,Spel-It-Rite,149.95,99.99,Software America
+40,SW8376,Publishing,Desktop Commando,350.0,245.0,"Software America, Inc."
+41,SW8511,Publishing,Forms for Bureaucrats,129.0,89.0,Software America
+42,SW2782,Spreadsheet,Workmate IV,189.95,149.0,JJ Higgins
+43,SW2927,Spreadsheet,Superquik,99.95,85.5,JJ Higgins & Company
+44,SW4323,Spreadsheet,Top-To-Bottom,95.95,79.95,JJ Higgins & Co.
+45,SW5655,Spreadsheet,Snappy Summary,225.75,178.0,JJ Higgins & Company
+46,SW6180,Spreadsheet,Bottom Line,112.5,89.9,JJ Higgins & Company
+47,SW7385,Spreadsheet,Fudge-It,155.75,102.0,JJ Higgins & Company
+48,SW8001,Spreadsheet,Totals-R-Us,172.5,115.9,JJ Higgins & Company
+49,SW4831,Training,Learn LISP,49.95,45.0,JJ Higgins
+50,SW5952,Training,"C Si, Si",42.0,35.0,"JJ Higgins & Co., Inc."
+51,SW7271,Training,"Easy as Uno, Dos, Tres",30.0,23.0,JJ Higgins
+52,SW1612,Utility,Disk Magic,65.95,50.0,JJ Higgins
+53,SW1807,Utility,Backtrack,49.95,39.0,Software America
+54,SW1828,Utility,Make-a-Copy,95.25,54.8,"Software America, Inc."
+55,SW2147,Utility,Virus Innovulator,75.85,59.0,"Hardware Concepts, Inc."
+56,SW2181,Utility,Memory Expander,83.95,66.0,"Hardware Concepts, Inc."
+57,SW2288,Utility,Uncorrupt,79.95,69.0,"Hardware Concepts, Incorporated"
+58,SW3104,Utility,Print-It Fast,81.5,69.0,"Hardware Concepts, Inc."
+59,SW3482,Utility,Boffo Buffers,125.3,95.0,"Hardware Concepts, Inc."
+60,SW4825,Utility,Expert Backup,175.35,139.0,"Hardware Concepts, Inc."
+61,GD1001,Hand Tools,Shovel,15.0,7.0,Lands Alive!
+62,GD1010,Hand Tools,Pick,16.0,8.0,"Lands Alive!, Inc."
+63,GD1100,Hand Tools,Rake,13.0,6.0,Lands Alive!
+64,GD1200,Hand Tools,Ax,21.0,9.0,Lands Alive!
+65,GD1300,Hand Tools,Trowel,14.0,7.0,"Lands Alive, Inc."
+66,GD1400,Hand Tools,Edger,32.0,20.0,Yard Machines
+67,GD1500,Hand Tools,Hand Spade,10.0,4.0,Lands Alive!
+68,GD1600,Hand Tools,Hand Claw,10.0,4.0,Lands Alive!
+69,GD2000,Bulbs,Tulips,14.0,6.0,"Flowers, Etc."
+70,GD3000,Power Tools,Lawn Mover,350.0,150.0,Snipper
+71,GD3100,Power Tools,Weed Eater,78.0,45.0,"Snipper, Inc."
+72,GD3200,Power Tools,Leaf Blower,84.0,36.0,Snipper
+73,GD3300,Power Tools,Chain Saw,160.0,100.0,Snipper Incorporated
+74,GD3400,Power Tools,Tiller,450.0,200.0,Yard Machines
+75,GD2100,Bulbs,Iris,14.0,6.0,"Flowers, Etc."
+76,GD2200,Bulbs,Crocis,14.0,6.0,"Flowers, Etc."
+77,GD2300,Bulbs,Daffidills,14.0,6.0,"Flowers, Etc."
+78,GD2400,Bulbs,Hybiscus,16.0,7.0,"Flowers, Etc."
+79,GD4000,Seeds,Carrots,5.0,1.0,"Veggies, Inc."
+80,GD4100,Seeds,Radishes,3.0,1.0,"Veggies, Inc."
+81,GD4200,Seeds,Lettuce,3.0,1.0,"Veggies, Inc."
+82,GD4300,Seeds,Tomatoes,3.0,1.5,"Veggies, Inc."
+83,GD4400,Seeds,Cucumbers,3.0,1.0,"Veggies, Inc."
+84,SP1000,Team,Foot Ball,26.0,13.0,Champion Sporting Goods
+85,SP1100,Team,Base Ball,8.0,3.0,Champion Sporting Goods
+86,SP1200,Team,Base Ball Glove,48.0,23.0,Champion Sporting Goods
+87,SP1300,Team,Hockey Stick,23.0,12.0,Champion Sporting Goods
+88,SP1400,Team,Basket Ball,34.0,16.0,Champion Sporting Goods
+89,SP1500,Team,Field Hockey Stick,23.0,12.0,Champion Sporting Goods
+90,SP1600,Team,Lacrosse Stick,28.0,12.0,Champion Sporting Goods
+91,SP2000,Recreational,Snow Skis,320.0,160.0,"Winter Sports, Inc."
+92,SP3000,Camping,Tent,140.0,60.0,RCI
+93,SP2200,Recreational,Roller Blades,120.0,70.0,Champion Sporting Goods
+94,SP2300,Recreational,Bicycle,480.0,200.0,All-American Bicycles
+95,SP2400,Recreational,Water Skis,130.0,56.0,Aqua Sports Company
+96,SP2500,Recreational,Golf Clubs,600.0,250.0,Champion Sporting Goods
+97,SP2600,Recreational,Tennis Racket,83.0,35.0,Champion Sporting Goods
+98,SP2700,Recreational,Squash Racket,43.0,18.0,Champion Sporting Goods
+99,SP3100,Camping,Back Pack,180.0,98.0,Champion Sporting Goods Inc.
+100,SP3200,Camping,Hiking Boots,120.0,80.0,RCI
+101,SP3300,Camping,Compass,21.0,6.0,R.C.I.
+102,SP3400,Camping,Knife,32.0,15.0,RCI
+103,SP3500,Camping,Lantern,43.0,21.0,RCI
+104,PT1000,Dog,Bowl,7.0,2.0,"Luv-Yur-Pet, Inc."
+105,PT1100,Dog,Blanket,14.0,4.0,Luv-Yur-Pet
+106,PT1200,Dog,Food,16.0,4.0,Gates Supply Company
+107,PT1300,Dog,Toy,8.0,3.0,Luv-Yur-Pet
+108,PT1400,Dog,Collar,12.0,5.0,Luv-Yur-Pet
+109,PT2000,Cat,Collar,12.0,5.0,"Luv-Yur-Pet, Inc."
+110,PT2100,Cat,Bowl,7.0,2.0,Luv-Yur-Pet
+111,PT2200,Cat,Toy,8.0,3.0,Luv-Yur-Pet
+112,PT2300,Cat,Bed,32.0,14.0,Pet Furnishings
+113,PT2400,Cat,Litter Box,14.0,6.0,"Luv-Yur-Pet, Inc."
+114,PT3100,Bird,Cage,54.0,34.0,Pet Furnishings
+115,PT3200,Bird,Food,12.0,3.0,Gates Supply Company
+116,PT3300,Bird,Water Dish,4.0,1.0,Luv-Yur-Pet
+117,PT3400,Bird,Toy,6.0,2.5,Luv-Yur-Pet
+118,PT3500,Bird,Cage Cover,12.0,8.0,Pet Furnishings
+119,PT4100,Fish,Aquarium,52.0,20.0,Aquariums Alive
+120,PT4200,Fish,Food,6.0,2.5,Gates Supply Company
+121,PT4300,Fish,Ornament,12.0,5.0,Aquariums Alive
+122,PT4400,Fish,Heater,12.0,4.0,Aquariums Alive
+123,PT4500,Fish,Pump,34.0,14.0,Aquariums Alive
+124,PT4600,Fish,Filter,18.0,8.0,"Aquariums Alive, Inc."
+125,PT4700,Fish,Net,4.0,1.0,Aquariums Alive
+126,CC1100,Heads,Farmer,56.0,34.0,Figurines
+127,CC1200,Heads,Soldier,56.0,34.0,Figurines
+128,CC1300,Heads,Pilot,56.0,34.0,Figurines
+129,CC1400,Heads,Nurse,56.0,34.0,"Figurines, Inc."
+130,CC1500,Heads,Doctor,56.0,34.0,Figurines
+131,CC2100,Figures,Fireman,87.0,43.0,"Figurines, Inc."
+132,CC2200,Figures,Santa,87.0,43.0,Seasons
+133,CC2300,Figures,Policeman,87.0,43.0,Figurines
+134,CC2400,Figures,Ice Skater,87.0,43.0,Seasons
+135,CC2500,Figures,Football Player,87.0,43.0,Figurines
+136,CC2600,Figures,Baseball Player,87.0,43.0,Figurines
+137,CC3100,Plates,Sound of Music,35.0,17.0,Trinkets and Things
+138,CC3200,Plates,Wizard of Oz,35.0,17.0,Trinkets n' Things
+139,CC3300,Plates,Norman Rockwell,35.0,17.0,Trinkets n' Things
+140,CC3400,Plates,Beatles,35.0,17.0,Trinkets n' Things
+141,CC3500,Plates,Christmas,35.0,17.0,Seasons
+142,CC3600,Plates,Elvis,35.0,17.0,Trinkets n' Things
+143,CC3700,Plates,James Dean,35.0,17.0,Trinkets n' Things
+144,CC4100,Animals,Dog,45.0,22.0,Special Pets
+145,CC4200,Animals,Cat,45.0,22.0,Special Pets
+146,CC4300,Animals,Horse,45.0,22.0,Special Pets
+147,CC4400,Animals,Bear,45.0,22.0,Wilderness Life
+148,CC4500,Animals,Camel,45.0,22.0,Wilderness Life
+149,CC4600,Animals,Deer,45.0,22.0,Wilderness Life
+150,CC4700,Animals,Turkey,45.0,22.0,Farm Life
+151,CC4800,Animals,Goat,45.0,22.0,Farm Life
+152,CC4900,Animals,Cow,45.0,22.0,Farm Life
+153,TY1100,Sporting Goods,Watermark,15.99,11.49,Toyz
+154,TY1200,Sporting Goods,BB Shooter,27.59,18.34,Toyz
+155,TY1300,Sporting Goods,Fake Jake,5.99,3.59,Toyz
+156,TY1400,Sporting Goods,War Fighter,13.49,9.84,"Toyz, Inc."
+157,TY1500,Sporting Goods,Football Pro,19.99,13.21,Toyz
+158,TY1600,Sporting Goods,Baseball Jr.,13.49,8.07,Toyz
+159,TY1700,Sporting Goods,T-Ball Set,27.98,21.44,Toyz
+160,TY1800,Sporting Goods,Basketball,38.99,30.02,Toyz
+161,TY1950,Sporting Goods,Tricycle,128.97,113.37,All-American Bicycles
+162,TY1850,Sporting Goods,Rollerblades,56.97,44.97,"Champion Sporting Goods, Inc."
+163,TY1750,Sporting Goods,Rollerskates,37.69,31.29,"Champion Sporting Goods, Inc."
+164,TY1650,Sporting Goods,Skateboard,18.99,13.51,"Champion Sporting Goods, Inc."
+165,TY2100,Play Mates,Crawly Molly,32.29,23.39,Toyz
+166,TY2200,Play Mates,Dress-Up Girl,18.99,15.41,Toyz
+167,TY2300,Play Mates,Cradle Kid,23.99,19.43,Toyz
+168,TY2400,Play Mates,Teddy Bear,19.99,13.09,Schwartz & Company
+169,TY2500,Play Mates,Monkey,14.89,11.49,Schwartz & Co.
+170,TY2600,Play Mates,Puppy Dog,16.49,10.49,Schwartz & Company
+171,TY2700,Play Mates,Kitty Cat,13.59,9.03,Schwartz & Company
+172,TY3100,Child's World,My Own Kitchen,48.99,36.23,Schwartz & Company
+173,TY3200,Child's World,Iron It,7.98,5.55,Toyz
+174,TY3300,Child's World,My House,129.99,98.49,Toyz
+175,TY3400,Child's World,Accessory Kit,23.97,18.29,Toyz
+176,TY3500,Child's World,Gas Station,33.59,24.8,Toyz
+177,TY3600,Child's World,Barn Yard,19.99,16.4,Toyz
+178,TY3700,Child's World,Shopping Mall,38.99,26.4,Toyz
+179,TY3800,Child's World,Train Set,79.99,63.19,"Railroads, Etc."
+180,TY4100,Baby Toys,Silver Rattle,26.99,21.69,Lil' Folks
+181,TY4200,Baby Toys,Cloth Rattle,7.98,6.78,Lil' Folks
+182,TY4300,Baby Toys,Clown Rattle,12.99,8.49,Lil' Folks
+183,TY4400,Baby Toys,ABC-123,13.99,9.19,Lil' Folks
+184,TY4500,Baby Toys,Big Blocks,15.89,12.49,"Lil' Folks, Co."
+185,TY4600,Baby Toys,Block Bucket,8.96,7.36,Lil' Folks
+186,TY4700,Baby Toys,Snap Ems,14.98,11.52,Lil' Folks
+187,TY4800,Baby Toys,Stackables,4.99,3.96,Lil' Folks
+188,TY5100,Outdoor,Wading Pool,39.99,25.19,Yard Fun
+189,TY5200,Outdoor,Animal Float,6.99,3.53,Yard Fun
+190,TY5300,Outdoor,Jungle Gym,69.89,54.94,Yard Fun
+191,TY5400,Outdoor,Rope Swing,13.59,9.24,"Yard Fun, Inc."
+192,TY5500,Outdoor,Baby Swing,24.69,18.99,Yard Fun
+193,C3200,,,,,
+194,CC220,,,,,
+195,CC43)),,,,,
+196,GD10!),,,,,
+197,GD10)!,,,,,
+198,GD12)),,,,,
+199,TY1900,,,,,
